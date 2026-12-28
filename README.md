@@ -1,4 +1,4 @@
-<h1 align="center">Laytn Roark <sub>// KernelK3</sub></h1>
+<h1 align="center">Laytn Roark <sub> // CallMeKernel</sub></h1>
 
 <p align="center">
   Systems engineer, systems administrator, and security analyst &amp; researcher.<br>
@@ -15,7 +15,7 @@
 
 ```text
 laytn@debian:~$ whoami
-laytn roark // aka KernelK3
+laytn roark // aka CallMeKernel
 laytn@debian:~$ echo $MISSION
 Build. Break (legally). Learn. Share.
 ```
